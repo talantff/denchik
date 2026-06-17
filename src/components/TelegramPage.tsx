@@ -180,7 +180,7 @@ export default function TelegramPage() {
                 </a>
 
                 <a
-                  href="https://t.me/+81-84_-Z9PU1NmRi"
+                  href="https://t.me/+MV9RoigiCC41YTgy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-2.5 rounded-xl bg-transparent hover:bg-[#1b2632] text-center font-medium text-xs text-[#4cc4ff] border border-[#222f3d] transition-all flex items-center justify-center gap-1.5"
